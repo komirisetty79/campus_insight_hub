@@ -1,0 +1,109 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Campus Insight Hub Design System */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap');
+
+@layer base {
+  :root {
+    /* Brand Colors */
+    --background: 210 20% 97%;
+    --foreground: 222 47% 11%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+
+    /* Navy Primary */
+    --primary: 220 70% 18%;
+    --primary-foreground: 210 40% 98%;
+
+    /* Teal Secondary */
+    --secondary: 186 78% 42%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 210 20% 94%;
+    --muted-foreground: 215 16% 47%;
+
+    --accent: 186 78% 42%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 214 32% 88%;
+    --input: 214 32% 88%;
+    --ring: 220 70% 18%;
+
+    --radius: 0.75rem;
+
+    /* Custom tokens */
+    --navy: 220 70% 18%;
+    --navy-light: 220 55% 28%;
+    --teal: 186 78% 42%;
+    --teal-light: 186 78% 88%;
+    --gold: 40 96% 55%;
+    --success: 142 72% 42%;
+    --warning: 40 96% 55%;
+    --info: 210 100% 56%;
+
+    --sidebar-background: 220 70% 18%;
+    --sidebar-foreground: 210 40% 85%;
+    --sidebar-primary: 186 78% 42%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 220 55% 28%;
+    --sidebar-accent-foreground: 210 40% 98%;
+    --sidebar-border: 220 55% 24%;
+    --sidebar-ring: 186 78% 42%;
+
+    /* Gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(220 70% 18%), hsl(186 78% 35%));
+    --gradient-card: linear-gradient(135deg, hsl(220 70% 18% / 0.05), hsl(186 78% 42% / 0.08));
+
+    /* Shadows */
+    --shadow-card: 0 2px 12px -2px hsl(220 70% 18% / 0.12), 0 1px 3px hsl(220 70% 18% / 0.06);
+    --shadow-elevated: 0 8px 24px -4px hsl(220 70% 18% / 0.18), 0 2px 6px hsl(220 70% 18% / 0.08);
+    --shadow-sidebar: 4px 0 20px hsl(220 70% 18% / 0.25);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Outfit', sans-serif;
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: 'Outfit', sans-serif;
+  }
+
+  .gradient-hero {
+    background: var(--gradient-hero);
+  }
+
+  .shadow-card {
+    box-shadow: var(--shadow-card);
+  }
+
+  .shadow-elevated {
+    box-shadow: var(--shadow-elevated);
+  }
+
+  .shadow-sidebar {
+    box-shadow: var(--shadow-sidebar);
+  }
+}
